@@ -1,0 +1,16 @@
+# Model weights
+*.pth
+*.pt
+
+# Data and Folders
+3/
+images_*/
+
+# Ignore all images everywhere
+**/*.png
+**/*.jpg
+**/*.jpeg
+
+# Allow only images in the specific README images folder
+!images/
+!images/**
